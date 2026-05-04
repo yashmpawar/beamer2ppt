@@ -42,6 +42,7 @@ This tool prioritizes **visual fidelity over editability**.
 ## 👨‍🔬 Author
 
 Yash Mangesh Pawar
+
 Institute of Science, Mumbai
 
 ## 📜 License
