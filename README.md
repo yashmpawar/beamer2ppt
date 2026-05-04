@@ -11,6 +11,10 @@ Convert LaTeX Beamer PDF slides into PowerPoint (PPTX) with **pixel-perfect fide
 * Clean CLI interface with styled output
 * Designed for academic presentations
 
+## 🖥 CLI Preview
+
+![CLI](assets/demo.png)
+
 ## 📦 Installation
 
 ```bash
