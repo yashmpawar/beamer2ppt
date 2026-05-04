@@ -1,5 +1,7 @@
 # Beamer2PPT 🎓
 
+> Pixel-perfect LaTeX Beamer → PowerPoint converter
+
 Convert LaTeX Beamer PDF slides into PowerPoint (PPTX) with **pixel-perfect fidelity**.
 
 ## 🚀 Features
